@@ -39,7 +39,24 @@ def preprocess_data(file_path="dataset-fashion.csv"):
         )
         
         # Pilih kolom yang relevan untuk analisis atribut
-        df_processed = df[['color', 'material', 'pattern', 'category', 'gender', 'age_group', 'customer_interest_metric', 'sales_count', 'average_rating']]
+        # df_processed = df[['color', 'material', 'pattern', 'category', 'gender', 'age_group', 'customer_interest_metric', 'sales_count', 'average_rating']]
+        df_processed = df[
+            [
+                'color',
+                'material',
+                'pattern',
+                'category',
+                'gender',
+                'age_group',
+                'sales_count',
+                'average_rating',
+                'wish_list_count',
+                'sales_score',
+                'rating_score',
+                'wishlist_score',
+                'customer_interest_metric'
+            ]
+        ]
         
         print("Preprocessing selesai. Data siap untuk analisis.")
         return df_processed
